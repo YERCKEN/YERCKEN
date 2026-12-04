@@ -1,20 +1,19 @@
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=42&pause=2000&color=FFFFFF&center=true&vCenter=true&width=600&lines=YERCKEN)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=42&pause=2000&color=FFFFFF&center=true&vCenter=true&width=600&lines=Edwar+Gonzalez;YERCKEN)](https://git.io/typing-svg)
 
 </div>
 
 ---
 
-## About me
+## Sobre mí
 
-I'm a frontend-focused web developer who enjoys building clean, intuitive interfaces.
-I work mainly with Angular and TypeScript, and occasionally dive into the backend with ASP.NET Core.
-Outside of code, I'm into art — it influences the way I think about design and UI.
-
-- 🎨 Into art and design — it bleeds into my UI work
-- 🌐 Web development is my main focus
-- 🛠️ VS Code is my daily driver
+Soy desarrollador de software y disfruto construir productos completos, desde la lógica del
+backend hasta la experiencia visual que llega al usuario. Me apasiona especialmente el diseño y
+el desarrollo web: me gusta cuidar los detalles, pensar en cómo se siente una interfaz y lograr
+que algo funcione bien y además se vea bien. Trabajo principalmente con Angular, TypeScript y
+Next.js, y cuando el proyecto lo pide me muevo al backend con ASP.NET Core. Fuera del código
+está el arte, que influye directamente en mi forma de pensar el diseño y la UI.
 
 ---
 
@@ -32,6 +31,7 @@ Outside of code, I'm into art — it influences the way I think about design and
 <p>
   <img src="https://img.shields.io/badge/ASP.NET_Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" />
   <img src="https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white" />
+  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" />
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
   <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" />
 </p>
@@ -46,6 +46,7 @@ Outside of code, I'm into art — it influences the way I think about design and
 
 ### Auth & Security
 <p>
+  <img src="https://img.shields.io/badge/Microsoft_Entra_ID-0078D4?style=for-the-badge&logo=microsoft&logoColor=white" />
   <img src="https://img.shields.io/badge/Auth0-EB5424?style=for-the-badge&logo=auth0&logoColor=white" />
 </p>
 
